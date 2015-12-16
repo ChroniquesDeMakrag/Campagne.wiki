@@ -6,4 +6,6 @@ A l'ouest, sur une falaise près de l'océan, l'énorme portail poursuit sa rota
 
 Les trois villes de a régions ont vu leur défense renforcés. La région tout entière est à présent barricadée par une vulgaire palissade de bois. Des patrouilles de miliciens sillonent la contrée. On craint une nouvelle attaque.
 
+![image corps pendu](http://i.imgur.com/h6fANLY.jpg)
+
 Deux semaines après, toujours aucune nouvelle de leur maître...
